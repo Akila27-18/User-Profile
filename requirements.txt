@@ -1,0 +1,11 @@
+Django==5.2.5
+pytz
+sqlparse
+asgiref
+Pillow
+django-crispy-forms
+crispy-bootstrap5   
+django-allauth
+gunicorn
+dj_database_url
+whitenoise
